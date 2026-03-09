@@ -1,0 +1,232 @@
+/* Página de Error 404 */
+.error-404 {
+    height: calc(100vh - 70px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background: linear-gradient(135deg, #f5f9fc 0%, #e8f4f8 100%);
+    min-height: 600px;
+}
+
+.error-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    max-width: 1050px;
+    width: 100%;
+}
+
+.error-content {
+    text-align: left;
+}
+
+/* Número del Error */
+.error-number {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    font-size: 4rem;
+    font-weight: 900;
+    color: #13a4ec;
+}
+
+.error-icon {
+    font-size: 3.5rem;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Título */
+.error-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2d4a5c;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+/* Descripción */
+.error-description {
+    font-size: 1.1rem;
+    color: #4c809a;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+/* Sugerencias */
+.error-suggestions {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    border-left: 4px solid #13a4ec;
+}
+
+.suggestion-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #2d4a5c;
+    margin-bottom: 1rem;
+}
+
+.error-suggestions ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.error-suggestions li {
+    margin-bottom: 0.8rem;
+}
+
+.error-suggestions li:last-child {
+    margin-bottom: 0;
+}
+
+.error-suggestions a {
+    display: inline-block;
+    color: #13a4ec;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    background-color: rgba(19, 164, 236, 0.1);
+}
+
+.error-suggestions a:hover {
+    background-color: #13a4ec;
+    color: white;
+    transform: translateX(5px);
+}
+
+/* Ilustración */
+.error-illustration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+}
+
+.error-illustration svg {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    filter: drop-shadow(0 8px 20px rgba(19, 164, 236, 0.2));
+}
+
+/* Responsive - Tablets */
+@media (max-width: 768px) {
+    .error-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .error-404 {
+        height: auto;
+        min-height: auto;
+        padding: 3rem 1rem;
+    }
+
+    .error-content {
+        text-align: center;
+    }
+
+    .error-number {
+        justify-content: center;
+        font-size: 3.5rem;
+    }
+
+    .error-title {
+        font-size: 2rem;
+    }
+
+    .error-description {
+        font-size: 1rem;
+    }
+
+    .error-illustration {
+        height: 250px;
+    }
+}
+
+/* Responsive - Móviles */
+@media (max-width: 480px) {
+    .error-404 {
+        padding: 2rem 1rem;
+    }
+
+    .error-number {
+        font-size: 2.5rem;
+        gap: 0.5rem;
+    }
+
+    .error-icon {
+        font-size: 2rem;
+    }
+
+    .error-title {
+        font-size: 1.5rem;
+    }
+
+    .error-description {
+        font-size: 0.95rem;
+    }
+
+    .error-suggestions {
+        padding: 1rem;
+    }
+
+    .error-suggestions a {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.9rem;
+    }
+
+    .error-illustration {
+        height: 200px;
+    }
+}
+
+/* Animación de entrada */
+.error-content {
+    animation: slideInLeft 0.6s ease-out;
+}
+
+.error-illustration {
+    animation: slideInRight 0.6s ease-out;
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

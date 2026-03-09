@@ -1,0 +1,1158 @@
+/* Dashboard Admin Container */
+.seccion-dashboard-admin {
+    padding: 2.2rem 2.5rem;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+/* Cards Overview */
+.seccion-dashboard-admin .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.seccion-dashboard-admin .card {
+    background: #ffffff;
+    padding: 1.5rem;
+    border-radius: 16px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.seccion-dashboard-admin .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.seccion-dashboard-admin .card small {
+    display: block;
+    color: #4c809a;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.seccion-dashboard-admin .card h3 {
+    font-size: 1.7rem;
+    color: #2d4a5c;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Sections */
+.seccion-dashboard-admin section {
+    background: #ffffff;
+    padding: 1.6rem;
+    border-radius: 16px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    margin-bottom: 2rem;
+}
+
+.seccion-dashboard-admin section h2 {
+    font-size: 1.4rem;
+    color: #2d4a5c;
+    margin-bottom: 1.2rem;
+    font-weight: 700;
+    display: inline-block;
+}
+
+/* Section Header */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.section-actions {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.section-header h2 {
+    display: inline-block;
+    margin: 0;
+}
+
+.section-header select {
+    padding: 10px 20px;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: #2d4a5c;
+    background-color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: "Montserrat", sans-serif;
+}
+
+.section-header select:hover {
+    border-color: #13a4ec;
+}
+
+.section-header select:focus {
+    outline: none;
+    border-color: #13a4ec;
+    box-shadow: 0 0 0 3px rgba(19, 164, 236, 0.1);
+}
+
+/* Buttons */
+.btn {
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    font-family: "Montserrat", sans-serif;
+}
+
+.btn.primary {
+    background-color: #13a4ec;
+    color: white;
+    padding: 10px 20px;
+    box-shadow: 0 2px 10px rgba(19, 164, 236, 0.22);
+}
+
+.btn.primary:hover {
+    background-color: #0d8cd5;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(19, 164, 236, 0.28);
+}
+
+.btn.warning {
+    background-color: #f4c067;
+    color: #2d4a5c;
+    padding: 10px 20px;
+    box-shadow: 0 4px 12px rgba(244, 192, 103, 0.3);
+}
+
+.btn.warning:hover {
+    background-color: #eab34f;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(234, 179, 79, 0.26);
+}
+
+.btn.cancel {
+    background-color: transparent;
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    border-radius: 6px;
+}
+
+.btn.cancel:hover {
+    background-color: #e74c3c;
+    color: white;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(231, 76, 60, 0.22);
+}
+
+.top-action {
+    float: right;
+    margin-top: -5px;
+}
+
+/* Tables */
+.table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-top: 1.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+}
+
+thead {
+    background-color: #f9fbfd;
+}
+
+thead th {
+    padding: 1rem;
+    text-align: left;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #4c809a;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #e9ecef;
+    white-space: nowrap;
+}
+
+tbody td {
+    padding: 1.2rem 1rem;
+    color: #2d4a5c;
+    border-bottom: 1px solid #e9ecef;
+    font-size: 0.95rem;
+}
+
+tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* Muted row */
+.row-muted td {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Status Badges */
+.status {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.status.pending {
+    background-color: #e3f2fd;
+    color: #13a4ec;
+}
+
+.status.completed {
+    background-color: #d4edda;
+    color: #28a745;
+}
+
+/* Schedule Line */
+.schedule-line {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+}
+
+.schedule-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem 1rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+    font-weight: 600;
+    color: #2d4a5c;
+}
+
+.schedule-item .btn.cancel {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    margin: 0;
+}
+
+/* Modal forms */
+.modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0.5rem 0;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.form-row.inline {
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.form-row.inline > div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.modal-form label {
+    font-weight: 600;
+    color: #2d4a5c;
+}
+
+.modal-form input,
+.modal-form select,
+.modal-form textarea {
+    border: 1px solid #e0e6ed;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 0.95rem;
+    font-family: "Montserrat", sans-serif;
+    color: #2d4a5c;
+}
+
+.modal-form input:focus,
+.modal-form select:focus,
+.modal-form textarea:focus {
+    outline: none;
+    border-color: #13a4ec;
+    box-shadow: 0 0 0 3px rgba(19, 164, 236, 0.12);
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+}
+
+/* Grid layout para modal de agendar clase */
+.modal-description {
+    color: #4c809a;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.grid-clases-admin {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.calendario-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.calendario-container > * {
+    width: 100%;
+    max-width: 100%;
+}
+
+.horarios {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-left: 1rem;
+    border-left: 1px solid #e0e0e0;
+}
+
+.horarios > span {
+    color: #4c809a;
+    font-size: 0.9rem;
+}
+
+.horarios strong {
+    color: #13a4ec;
+    font-weight: 600;
+}
+
+.contenedor-horarios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 0.5rem;
+}
+
+.contenedor-horarios .hora {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    font-weight: 600;
+    color: #2d4a5c;
+    font-size: 0.85rem;
+}
+
+.contenedor-horarios .hora:hover {
+    border-color: #13a4ec;
+    background-color: #e3f2fd;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(19, 164, 236, 0.2);
+}
+
+.contenedor-horarios .hora.selected {
+    border-color: #13a4ec;
+    background-color: #e3f2fd;
+    box-shadow: 0 2px 8px rgba(19, 164, 236, 0.2);
+}
+
+.form-datos {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.form-field label {
+    font-weight: 600;
+    color: #2d4a5c;
+    font-size: 0.85rem;
+}
+
+.form-field input,
+.form-field select {
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 0.9rem;
+    font-family: "Montserrat", sans-serif;
+    color: #2d4a5c;
+    transition: all 0.3s ease;
+    background-color: #f8f9fa;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+    outline: none;
+    border-color: #13a4ec;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(19, 164, 236, 0.1);
+}
+
+.contenedor-boton {
+    grid-column: 1 / span 2;
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e0e0e0;
+    margin-top: 0.5rem;
+}
+
+.contenedor-boton button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: "Montserrat", sans-serif;
+}
+
+.contenedor-boton button[type="submit"] {
+    background-color: #13a4ec;
+    color: white;
+    box-shadow: 0 4px 12px rgba(19, 164, 236, 0.3);
+}
+
+.contenedor-boton button[type="submit"]:hover:not(:disabled) {
+    background-color: #0d8cd5;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(19, 164, 236, 0.4);
+}
+
+.contenedor-boton button[type="submit"]:disabled {
+    background-color: #b0c4de;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.contenedor-boton .btn-cancel {
+    background-color: transparent;
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+}
+
+.contenedor-boton .btn-cancel:hover {
+    background-color: #e74c3c;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(231, 76, 60, 0.3);
+}
+
+/* ===== Disponibilidad Semanal ===== */
+.disponibilidad-semanal {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+    margin-bottom: 2rem;
+    border: 1px solid rgba(19, 164, 236, 0.1);
+}
+
+.disponibilidad-semanal h2 {
+    font-size: 1.5rem;
+    color: #2d4a5c;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    position: relative;
+    padding-left: 0;
+}
+
+.disponibilidad-subtitle {
+    color: #7c8a98;
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+    font-weight: 400;
+    padding-left: 0;
+}
+
+.disponibilidad-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Animación al cargar */
+.disponibilidad-dia-container {
+    animation: fadeInUp 0.4s ease-out backwards;
+}
+
+.disponibilidad-dia-container:nth-child(1) {
+    animation-delay: 0.05s;
+}
+.disponibilidad-dia-container:nth-child(2) {
+    animation-delay: 0.1s;
+}
+.disponibilidad-dia-container:nth-child(3) {
+    animation-delay: 0.15s;
+}
+.disponibilidad-dia-container:nth-child(4) {
+    animation-delay: 0.2s;
+}
+.disponibilidad-dia-container:nth-child(5) {
+    animation-delay: 0.25s;
+}
+.disponibilidad-dia-container:nth-child(6) {
+    animation-delay: 0.3s;
+}
+.disponibilidad-dia-container:nth-child(7) {
+    animation-delay: 0.35s;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.disponibilidad-dia-container {
+    background-color: #ffffff;
+    border: 2px solid transparent;
+    border-radius: 14px;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    min-height: 60px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.disponibilidad-dia-container:has(input:checked) {
+    background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+    border-color: rgba(19, 164, 236, 0.2);
+}
+
+.disponibilidad-dia-container:has(input:not(:checked)) {
+    background-color: #fafbfc;
+    opacity: 0.7;
+}
+
+.disponibilidad-dia-container:hover {
+    box-shadow: 0 4px 12px rgba(19, 164, 236, 0.08);
+    border-color: rgba(19, 164, 236, 0.15);
+    transform: translateY(-1px);
+}
+
+.dia-row {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.1rem 1.5rem;
+}
+
+/* Toggle Switch */
+.toggle-switch {
+    position: relative;
+    width: 52px;
+    height: 28px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle-slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, #dfe3e8 0%, #c5cdd6 100%);
+    border-radius: 34px;
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.toggle-slider:before {
+    position: absolute;
+    content: "";
+    height: 22px;
+    width: 22px;
+    left: 3px;
+    bottom: 3px;
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border-radius: 50%;
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.toggle-switch input:checked + .toggle-slider {
+    background: linear-gradient(135deg, #13a4ec 0%, #0d8cd5 100%);
+    box-shadow:
+        0 0 0 4px rgba(19, 164, 236, 0.1),
+        inset 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+.toggle-switch input:checked + .toggle-slider:before {
+    transform: translateX(24px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.toggle-switch:hover .toggle-slider {
+    transform: scale(1.02);
+}
+
+/* Nombre del día */
+.dia-nombre {
+    font-weight: 600;
+    color: #2d4a5c;
+    font-size: 0.95rem;
+    min-width: 45px;
+    transition: all 0.2s ease;
+    letter-spacing: 0.3px;
+}
+
+.disponibilidad-dia-container:has(input:not(:checked)) .dia-nombre {
+    color: #b8c1cc;
+}
+
+/* Rangos de horarios */
+.rangos-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    align-items: center;
+    flex: 1;
+}
+
+.rango-horario {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: linear-gradient(135deg, #f8f9fc 0%, #f1f3f7 100%);
+    padding: 0.45rem 0.8rem;
+    border-radius: 10px;
+    border: 1px solid #e3e8ef;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.rango-horario:hover:not(:has(.time-input:disabled)) {
+    border-color: #13a4ec;
+    background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+    box-shadow: 0 2px 6px rgba(19, 164, 236, 0.1);
+}
+
+.rango-horario:has(.time-input:disabled) {
+    opacity: 0.45;
+    background: linear-gradient(135deg, #f5f6f8 0%, #eceef1 100%);
+}
+
+.time-input {
+    border: none;
+    background: transparent;
+    padding: 6px 10px;
+    font-size: 0.88rem;
+    font-family: "Montserrat", sans-serif;
+    color: #2d4a5c;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    min-width: 90px;
+    letter-spacing: 0.3px;
+}
+
+.time-input:hover:not(:disabled) {
+    background-color: rgba(19, 164, 236, 0.08);
+    color: #13a4ec;
+}
+
+.time-input:focus {
+    outline: none;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(19, 164, 236, 0.15);
+    color: #13a4ec;
+}
+
+.time-input:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.separador {
+    color: #95a5b8;
+    font-weight: 600;
+    font-size: 0.9rem;
+    user-select: none;
+}
+
+.btn-remove-rango {
+    background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%);
+    border: none;
+    color: #e74c3c;
+    font-size: 1.25rem;
+    cursor: pointer;
+    padding: 2px 6px;
+    line-height: 1;
+    transition: all 0.2s ease;
+    border-radius: 6px;
+    font-weight: 600;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-remove-rango:hover:not(:disabled) {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+    color: white;
+    transform: scale(1.1);
+    box-shadow: 0 2px 6px rgba(231, 76, 60, 0.3);
+}
+
+.btn-remove-rango:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+/* Acciones del día */
+.dia-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-left: auto;
+}
+
+.btn-icon {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border: 2px solid #e3e8ef;
+    border-radius: 10px;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    color: #2d4a5c;
+    font-size: 1.2rem;
+    font-weight: 700;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.btn-icon:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.btn-icon.add {
+    color: #13a4ec;
+}
+
+.btn-icon.add:hover:not(:disabled) {
+    background: linear-gradient(135deg, #13a4ec 0%, #0d8cd5 100%);
+    border-color: #13a4ec;
+    color: white;
+    box-shadow: 0 4px 12px rgba(19, 164, 236, 0.35);
+}
+
+.btn-icon.duplicate {
+    color: #4c809a;
+}
+
+.btn-icon.duplicate:hover:not(:disabled) {
+    background: linear-gradient(135deg, #4c809a 0%, #3a6a7f 100%);
+    border-color: #4c809a;
+    color: white;
+    box-shadow: 0 4px 12px rgba(76, 128, 154, 0.35);
+}
+
+.btn-icon:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.btn-icon svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .grid-clases-admin {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .horarios {
+        border-left: none;
+        border-top: 2px solid #e9ecef;
+        padding-top: 1.5rem;
+    }
+
+    .contenedor-boton {
+        grid-column: 1;
+        flex-direction: column;
+    }
+
+    .contenedor-boton button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .seccion-dashboard-admin {
+        padding: 1.5rem;
+    }
+
+    .seccion-dashboard-admin .card {
+        padding: 1.5rem;
+    }
+
+    .seccion-dashboard-admin .card h3 {
+        font-size: 1.5rem;
+    }
+
+    .seccion-dashboard-admin section {
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .seccion-dashboard-admin section h2 {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+        display: block;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .section-actions {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .section-header select {
+        width: 100%;
+    }
+
+    .top-action {
+        float: none;
+        display: block;
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+    table {
+        font-size: 0.85rem;
+    }
+
+    thead th,
+    tbody td {
+        padding: 0.8rem 0.5rem;
+    }
+
+    .schedule-line {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .schedule-item {
+        width: 100%;
+        justify-content: space-evenly;
+    }
+
+    .schedule-item .btn.cancel {
+        align-self: flex-end;
+    }
+
+    .form-row.inline {
+        flex-direction: column;
+    }
+
+    /* Disponibilidad semanal responsive */
+    .disponibilidad-semanal {
+        padding: 1.75rem;
+        border-radius: 16px;
+    }
+
+    .disponibilidad-semanal h2 {
+        font-size: 1.35rem;
+    }
+
+    .dia-row {
+        flex-wrap: wrap;
+        gap: 1rem;
+        padding: 1.1rem;
+    }
+
+    .dia-nombre {
+        width: 100%;
+        order: -1;
+        font-size: 0.9rem;
+    }
+
+    .rangos-container {
+        width: 100%;
+        order: 2;
+    }
+
+    .dia-actions {
+        order: 3;
+        margin-left: 0;
+    }
+
+    .rango-horario {
+        padding: 0.5rem 0.7rem;
+    }
+
+    .time-input {
+        font-size: 0.85rem;
+        min-width: 85px;
+    }
+
+    .btn-icon {
+        width: 36px;
+        height: 36px;
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-clases-admin {
+        gap: 1rem;
+    }
+
+    .calendario-container {
+        padding: 0.75rem;
+    }
+
+    .horarios {
+        padding: 1rem 0;
+    }
+
+    .form-field input,
+    .form-field select {
+        padding: 8px 10px;
+        font-size: 0.85rem;
+    }
+
+    .contenedor-boton button {
+        padding: 8px 16px;
+        font-size: 0.85rem;
+    }
+
+    .seccion-dashboard-admin {
+        padding: 1rem;
+    }
+
+    .seccion-dashboard-admin .card {
+        padding: 1.2rem;
+    }
+
+    .seccion-dashboard-admin .card small {
+        font-size: 0.75rem;
+        margin-bottom: 0.3rem;
+    }
+
+    .seccion-dashboard-admin .card h3 {
+        font-size: 1.3rem;
+    }
+
+    .seccion-dashboard-admin section {
+        padding: 1.2rem;
+        margin-bottom: 1.2rem;
+        border-radius: 12px;
+    }
+
+    .seccion-dashboard-admin section h2 {
+        font-size: 1.2rem;
+        margin-bottom: 1rem;
+    }
+
+    table {
+        font-size: 0.75rem;
+        margin-top: 1rem;
+        min-width: 100%;
+    }
+
+    thead th {
+        font-size: 0.7rem;
+        padding: 0.6rem 0.3rem;
+    }
+
+    tbody td {
+        font-size: 0.75rem;
+        padding: 0.6rem 0.3rem;
+    }
+
+    .btn.cancel {
+        padding: 6px 12px;
+        font-size: 0.7rem;
+    }
+
+    .btn.primary,
+    .btn.warning {
+        padding: 8px 16px;
+        font-size: 0.85rem;
+    }
+
+    .top-action {
+        width: 100%;
+    }
+
+    .section-header {
+        margin-bottom: 0.5rem;
+    }
+
+    .section-header select {
+        padding: 8px 12px;
+        font-size: 0.85rem;
+    }
+
+    .schedule-line {
+        gap: 0.5rem;
+    }
+
+    .schedule-item {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.85rem;
+        gap: 0.75rem;
+    }
+
+    .schedule-item .btn.cancel {
+        padding: 4px 10px;
+        font-size: 0.7rem;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Disponibilidad semanal para móviles pequeños */
+    .disponibilidad-semanal {
+        padding: 1.25rem;
+        border-radius: 14px;
+    }
+
+    .disponibilidad-semanal h2 {
+        font-size: 1.15rem;
+    }
+
+    .disponibilidad-subtitle {
+        font-size: 0.82rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .dia-row {
+        padding: 0.9rem;
+        gap: 0.85rem;
+    }
+
+    .toggle-switch {
+        width: 46px;
+        height: 26px;
+    }
+
+    .toggle-slider:before {
+        height: 20px;
+        width: 20px;
+    }
+
+    .toggle-switch input:checked + .toggle-slider:before {
+        transform: translateX(20px);
+    }
+
+    .dia-nombre {
+        font-size: 0.85rem;
+        min-width: 38px;
+    }
+
+    .time-input {
+        font-size: 0.8rem;
+        padding: 5px 8px;
+        min-width: 80px;
+    }
+
+    .separador {
+        font-size: 0.85rem;
+    }
+
+    .rango-horario {
+        padding: 0.4rem 0.65rem;
+    }
+
+    .btn-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 1.1rem;
+    }
+
+    .btn-icon svg {
+        width: 14px;
+        height: 14px;
+    }
+
+    .btn-remove-rango {
+        width: 22px;
+        height: 22px;
+        font-size: 1.15rem;
+    }
+}

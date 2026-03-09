@@ -1,0 +1,462 @@
+.seccion-clases {
+    min-height: calc(100vh - 90px);
+    padding: 2rem 3rem;
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+}
+.seccion-clases h2 {
+    font-size: 2.5rem;
+    color: #2d4a5c;
+    font-weight: 700;
+    text-align: center;
+}
+.seccion-clases p {
+    font-size: 1.1rem;
+    color: #4c809a;
+    line-height: 1.6;
+    margin: 1rem 0;
+    text-align: center;
+}
+.grid-clases {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 100px;
+    gap: 20px;
+    background-color: white;
+    padding: 2rem 2rem 0 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 850px;
+    /* height: 450px; */
+}
+.horarios {
+    width: 100%;
+    height: 100%;
+    padding-left: 1rem;
+    border-left: 1px solid #e0e0e0;
+}
+.horarios span strong {
+    color: #13a4ec;
+    font-weight: 600;
+}
+.contenedor-horarios {
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.contenedor-horarios > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.4rem 0.4rem;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    border: 1px solid #e9ecef;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    font-weight: 600;
+    color: #2d4a5c;
+}
+.hora:hover {
+    border-color: #13a4ec;
+    background-color: #e3f2fd;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(19, 164, 236, 0.2);
+}
+.hora.selected {
+    border-color: #13a4ec;
+    background-color: #e3f2fd;
+    box-shadow: 0 2px 8px rgba(19, 164, 236, 0.2);
+}
+.contenedor-boton {
+    padding: 1.5rem 0;
+    grid-column: 1 / span 2;
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    border-top: 1px solid #e0e0e0;
+
+    button {
+        background-color: #13a4ec;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-size: 1rem;
+    }
+    button:hover:not(:disabled) {
+        background-color: #0d8cd5;
+    }
+    button:active:not(:disabled) {
+        transform: scale(0.95);
+    }
+    button:disabled {
+        background-color: #c9d9e3;
+        cursor: not-allowed;
+        opacity: 0.6;
+    }
+}
+
+.grid-compra {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    width: 800px;
+    height: 450px;
+}
+.clases {
+    padding: 1.5rem;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+
+    h4 {
+        font-size: 1.2rem;
+        color: #2d4a5c;
+        margin-bottom: 0.5rem;
+        font-weight: 600;
+    }
+    .cantidad-clases {
+        margin-top: 2rem;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+
+        button {
+            width: 50px;
+            padding: 10px 0;
+            background-color: #f1f5f9;
+            border: 1px solid #d8e6ee;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            color: #13303c;
+            font-weight: 600;
+            transition: all 0.15s ease;
+        }
+
+        button:disabled {
+            cursor: not-allowed;
+            opacity: 0.5;
+        }
+        button:hover:not(:disabled) {
+            background-color: #e2e8f0;
+            border-color: #cbd5e1;
+        }
+    }
+    .numeros-predefinidos {
+        margin-top: 2rem;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+
+        button {
+            flex: auto;
+            padding: 10px 0;
+            background-color: #f1f5f9;
+            border: 1px solid #d8e6ee;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            color: #13303c;
+            font-weight: 600;
+            transition: all 0.15s ease;
+        }
+        button:hover {
+            background-color: #e2e8f0;
+            border-color: #cbd5e1;
+        }
+        button.selected {
+            background-color: #e3f2fd;
+            border-color: #90caf9;
+        }
+    }
+    .num-clases {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #13a4ec;
+        min-width: 40px;
+        text-align: center;
+    }
+    .includes {
+        margin-top: 2rem;
+        text-align: left;
+    }
+
+    .includes ul {
+        list-style-type: disc;
+        padding-left: 1.5rem;
+    }
+    .includes ul li {
+        list-style: none;
+        position: relative;
+        padding-left: 1.5rem;
+        font-size: 1rem;
+        color: #4c809a;
+        margin-bottom: 0.5rem;
+    }
+    .includes ul li::before {
+        content: "✔";
+        color: #0f9d58; /* verde Google */
+        font-weight: bold;
+        position: absolute;
+        left: 0;
+        top: 0;
+    }
+}
+.pago {
+    /* width: 100%; */
+    display: flex;
+    justify-content: center;
+}
+
+.ticket {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(76, 128, 154, 0.06);
+    /* width: 100%; */
+}
+
+.ticket h3 {
+    font-size: 1.4rem;
+    color: #2d4a5c;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.ticket-detalles {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.ticket-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #4c809a;
+    font-size: 0.9rem;
+    padding: 0.75rem 0;
+}
+
+.ticket-item span:first-child {
+    font-weight: 500;
+}
+
+.ticket-valor {
+    color: #2d4a5c;
+    font-weight: 600;
+}
+
+.ticket-divider {
+    height: 1px;
+    background: #e6eef3;
+    margin: 0.5rem 0;
+}
+
+.ticket-total {
+    padding: 1rem 0 0.75rem 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #2d4a5c;
+}
+
+.ticket-valor-total {
+    color: #13a4ec;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+/* Botón de pago */
+.btn-pagar {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #13a4ec 0%, #0d8cd5 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(19, 164, 236, 0.3);
+}
+
+.btn-pagar:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(19, 164, 236, 0.4);
+}
+
+.btn-pagar:active:not(:disabled) {
+    transform: translateY(-1px);
+}
+
+.btn-pagar:disabled {
+    background: #c9d9e3;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+@media (max-width: 768px) {
+    .seccion-clases {
+        padding: 1.5rem 1rem;
+    }
+
+    .seccion-clases p {
+        font-size: 1rem;
+    }
+
+    .grid-clases {
+        width: 100%;
+        height: auto;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+        gap: 1rem;
+        padding: 1.5rem 1rem 0 1rem;
+    }
+
+    .calendario-container {
+        width: 100%;
+    }
+
+    .horarios {
+        border-left: none;
+        padding-left: 0;
+        padding-top: 1rem;
+        border-top: 1px solid #e0e0e0;
+        width: 100%;
+        height: auto;
+    }
+
+    .contenedor-boton {
+        grid-column: 1 !important;
+        padding: 1.5rem 0;
+        justify-content: center;
+    }
+
+    .contenedor-boton button {
+        width: auto;
+    }
+
+    .grid-compra {
+        width: 100%;
+        height: auto;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .clases {
+        padding: 1.25rem;
+    }
+
+    .numeros-predefinidos {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.75rem;
+    }
+    .numeros-predefinidos button {
+        flex: 0 0 45%;
+    }
+
+    .pago {
+        justify-content: stretch;
+    }
+
+    .ticket {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .seccion-clases {
+        padding: 1rem 0.75rem;
+    }
+
+    .seccion-clases p {
+        font-size: 0.9rem;
+        margin: 0.75rem 0;
+    }
+
+    .grid-clases {
+        width: 100%;
+        height: auto;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+        gap: 0.75rem;
+        padding: 1rem 0.75rem 0 0.75rem;
+        border-radius: 8px;
+    }
+
+    .calendario-container {
+        width: 100%;
+    }
+
+    .horarios {
+        border-left: none;
+        padding-left: 0;
+        padding-top: 0.75rem;
+        border-top: 1px solid #e0e0e0;
+        width: 100%;
+        height: auto;
+    }
+
+    .horarios span {
+        font-size: 0.85rem;
+    }
+
+    .horarios span strong {
+        font-size: 0.85rem;
+    }
+
+    .contenedor-horarios > div {
+        padding: 0.15rem 0.3rem;
+        font-size: 0.75rem;
+        min-height: 35px;
+    }
+
+    .contenedor-boton {
+        grid-column: 1 !important;
+        padding: 0.75rem 0;
+        justify-content: center;
+    }
+
+    .contenedor-boton button {
+        width: 100%;
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+
+    .clases h4 {
+        font-size: 1.05rem;
+    }
+
+    .cantidad-clases {
+        gap: 0.75rem;
+    }
+
+    .num-clases {
+        font-size: 2rem;
+    }
+
+    .numeros-predefinidos button {
+        flex: 0 0 48%;
+        padding: 10px;
+        font-size: 0.95rem;
+    }
+}

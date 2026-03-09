@@ -1,0 +1,40 @@
+.boton-fecha {
+    background-color: transparent;
+    color: #2d4a5c;
+}
+.vc-date[data-vc-date-today] .boton-fecha {
+    background-color: rgb(241 245 249);
+    color: #13a4ec;
+}
+.vc-date[data-vc-date-selected] .boton-fecha {
+    background-color: #13a4ec;
+    color: #fff;
+}
+
+[data-vc-date]:not(:has([data-vc-date-btn])),
+[data-vc-date][data-vc-date-disabled],
+[data-vc-date][data-vc-date-disabled] [data-vc-date-btn] {
+    color: lightblue;
+    text-decoration: line-through;
+}
+.boton-mes {
+    background-color: transparent;
+    color: #2d4a5c;
+}
+.boton-anio {
+    background-color: transparent;
+    color: #2d4a5c;
+}
+[data-vc-theme="light"] .boton-mes[data-vc-months-month-selected],
+[data-vc-theme="light"] .boton-anio[data-vc-years-year-selected] {
+    background-color: #13a4ec;
+    color: #fff;
+}
+[data-vc-theme="light"] .boton-mes:disabled,
+[data-vc-theme="light"] .boton-anio:disabled {
+    color: lightblue;
+}
+[data-vc-theme="light"] .vc-date[data-vc-date-month="next"] .boton-fecha,
+[data-vc-theme="light"] .vc-date[data-vc-date-month="prev"] .boton-fecha {
+    color: lightblue;
+}

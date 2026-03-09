@@ -1,0 +1,397 @@
+/* Dashboard Container */
+.seccion-dashboard {
+    padding: 2.2rem 2.5rem;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+/* Header Section */
+.dashboard-header {
+    margin-bottom: 2rem;
+}
+
+.dashboard-header .titulos h1 {
+    font-size: 2rem;
+    color: #2d4a5c;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.dashboard-header .titulos p {
+    color: #4c809a;
+    font-size: 1rem;
+}
+
+/* Cards Overview */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.card {
+    background: #ffffff;
+    padding: 1.5rem;
+    border-radius: 16px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card small {
+    display: block;
+    color: #4c809a;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.card h3 {
+    font-size: 1.7rem;
+    color: #2d4a5c;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Sections */
+.seccion-dashboard section {
+    background: #ffffff;
+    padding: 1.6rem;
+    border-radius: 16px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+    margin-bottom: 2rem;
+}
+
+.seccion-dashboard section h2 {
+    font-size: 1.4rem;
+    color: #2d4a5c;
+    margin-bottom: 1.2rem;
+    font-weight: 700;
+    display: inline-block;
+}
+
+/* Agendar Button */
+.btn.agendar {
+    background-color: #13a4ec;
+    color: white;
+    border: 1px solid #13a4ec;
+    padding: 10px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    float: right;
+    margin-top: -5px;
+    box-shadow: 0 2px 10px rgba(19, 164, 236, 0.22);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn.agendar svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+}
+
+.btn.agendar:hover {
+    background-color: #0d8cd5;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(19, 164, 236, 0.28);
+}
+
+.btn.agendar:active {
+    transform: translateY(0);
+}
+
+/* Tables */
+.table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-top: 1.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+}
+
+thead {
+    background-color: #f9fbfd;
+}
+
+thead th {
+    padding: 1rem;
+    text-align: left;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #4c809a;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #e9ecef;
+    white-space: nowrap;
+}
+
+tbody td {
+    padding: 1.2rem 1rem;
+    color: #2d4a5c;
+    border-bottom: 1px solid #e9ecef;
+    font-size: 0.95rem;
+}
+
+tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* Completed row styling */
+.row-completed td {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Status Badges */
+.status {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.status.pending {
+    background-color: #e3f2fd;
+    color: #13a4ec;
+}
+
+.status.completed {
+    background-color: #d4edda;
+    color: #28a745;
+}
+
+/* Cancel Button */
+.btn.cancel {
+    background-color: transparent;
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+    padding: 8px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn.cancel:hover {
+    background-color: #e74c3c;
+    color: white;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(231, 76, 60, 0.22);
+}
+
+.btn.cancel:active {
+    transform: translateY(0);
+}
+
+/* Purchase History Header */
+.purchases-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+.purchases-header select {
+    padding: 10px 20px;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: #2d4a5c;
+    background-color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: "Montserrat", sans-serif;
+}
+
+.purchases-header select:hover {
+    border-color: #13a4ec;
+}
+
+.purchases-header select:focus {
+    outline: none;
+    border-color: #13a4ec;
+    box-shadow: 0 0 0 3px rgba(19, 164, 236, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .seccion-dashboard {
+        padding: 1.5rem;
+    }
+
+    .dashboard-header .titulos h1 {
+        font-size: 1.8rem;
+    }
+
+    .dashboard-header .titulos p {
+        font-size: 1rem;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .card {
+        padding: 1.5rem;
+    }
+
+    .card h3 {
+        font-size: 1.5rem;
+    }
+
+    .seccion-dashboard section {
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .seccion-dashboard section h2 {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+        display: block;
+    }
+
+    .btn.agendar {
+        float: none;
+        display: flex;
+        width: 100%;
+        margin-top: 1rem;
+        justify-content: center;
+        padding: 12px 20px;
+    }
+
+    .purchases-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .purchases-header select {
+        width: 100%;
+    }
+
+    table {
+        font-size: 0.85rem;
+    }
+
+    thead th,
+    tbody td {
+        padding: 0.8rem 0.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .seccion-dashboard {
+        padding: 1rem;
+    }
+
+    .dashboard-header .titulos h1 {
+        font-size: 1.5rem;
+        margin-bottom: 0.3rem;
+    }
+
+    .dashboard-header .titulos p {
+        font-size: 0.9rem;
+    }
+
+    .cards {
+        gap: 0.8rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .card {
+        padding: 1.2rem;
+    }
+
+    .card small {
+        font-size: 0.75rem;
+        margin-bottom: 0.3rem;
+    }
+
+    .card h3 {
+        font-size: 1.3rem;
+    }
+
+    .seccion-dashboard section {
+        padding: 1.2rem;
+        margin-bottom: 1.2rem;
+        border-radius: 12px;
+    }
+
+    .seccion-dashboard section h2 {
+        font-size: 1.2rem;
+        margin-bottom: 1rem;
+    }
+
+    .btn.agendar {
+        padding: 10px 16px;
+        font-size: 0.9rem;
+        gap: 6px;
+    }
+
+    .btn.agendar svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    table {
+        font-size: 0.75rem;
+        margin-top: 1rem;
+        min-width: 100%;
+    }
+
+    thead th {
+        font-size: 0.7rem;
+        padding: 0.6rem 0.3rem;
+    }
+
+    tbody td {
+        font-size: 0.75rem;
+        padding: 0.6rem 0.3rem;
+    }
+
+    .btn.cancel {
+        padding: 6px 12px;
+        font-size: 0.75rem;
+    }
+
+    .purchases-header {
+        margin-bottom: 0.5rem;
+    }
+
+    .purchases-header h2 {
+        font-size: 1.1rem;
+    }
+
+    .purchases-header select {
+        padding: 8px 12px;
+        font-size: 0.85rem;
+    }
+}
